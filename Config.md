@@ -2,16 +2,16 @@ Each of the following files are populated at different stages of the bots runtim
 
 # Table of Contents
 
-1.  [Config.json](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Config.json)
-  * [Location](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Location)
-  * [Evolution](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Evolution)
-  * [Upgrading](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Upgrading)
-  * [Transferring](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Transferring)
-  * [Catching](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Catching)
-  * [Sniping](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Sniping)
-  * [Recycling/Items](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Recycling)
-  * [Other](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Other)
-2. [Auth.json](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md#Auth.json)
+1.  [Config.json](https://github.com/DNA64/NecroBotWiki/wiki/Config#Config.json)
+  * [Location](https://github.com/DNA64/NecroBotWiki/wiki/Config#Location)
+  * [Evolution](https://github.com/DNA64/NecroBotWiki/wiki/Config#Evolution)
+  * [Upgrading](https://github.com/DNA64/NecroBotWiki/wiki/Config#Upgrading)
+  * [Transferring](https://github.com/DNA64/NecroBotWiki/wiki/Config#Transferring)
+  * [Catching](https://github.com/DNA64/NecroBotWiki/wiki/Config#Catching)
+  * [Sniping](https://github.com/DNA64/NecroBotWiki/wiki/Config#Sniping)
+  * [Recycling/Items](https://github.com/DNA64/NecroBotWiki/wiki/Config#Recycling)
+  * [Other](https://github.com/DNA64/NecroBotWiki/wiki/Config#Other)
+2. [Auth.json](https://github.com/DNA64/NecroBotWiki/wiki/Config#Auth.json)
 
 # Config.json
 
