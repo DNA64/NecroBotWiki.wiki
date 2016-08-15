@@ -1,5 +1,3 @@
-## Compiled Releases
-
 # Getting Started - Compiled Release Setup
 
 Note: You will need some basic Computer Experience. Need help? Join the [Chat!](#) The Issue Tracker is not for help!
