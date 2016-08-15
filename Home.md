@@ -1,5 +1,5 @@
 # NecroBotWiki
-Reference documents for the original NecroBot intended for Educational use only.
+Reference document for the original NecroBot intended for Educational use only.
 
 Welcome to the Unofficial NecroBot wiki!
 
@@ -9,22 +9,23 @@ This wiki was rebuilt using Google cached pages in a effort to preserve the info
 
   * Home
   * [About Necrobot]
-  * [FAQ](https://github.com/DNA64/NecroBotWiki/blob/master/FAQ.md)
+  * [FAQ](https://github.com/DNA64/NecroBotWiki/wiki/FAQ)
   * [Getting Started]
-* [Compiled Release Setup](https://github.com/DNA64/NecroBotWiki/blob/master/Compiled-Releases.md)
-* [Source Code Setup [DEV]](https://github.com/DNA64/NecroBotWiki/blob/master/Source-Code.md)
-* [GPX Pathing Setup](https://github.com/DNA64/NecroBotWiki/blob/master/GPX-Pathing-Setup.md)
-* [Using your own DeviceInfo](https://github.com/DNA64/NecroBotWiki/blob/master/Device-Setup.md)
-  * [Chat & Rules](https://github.com/DNA64/NecroBotWiki/blob/master/Chat-&-Rules.md)
+* [Compiled Release Setup](https://github.com/DNA64/NecroBotWiki/wiki/Compiled-Releases)
+* [Source Code Setup [DEV]](https://github.com/DNA64/NecroBotWiki/wiki/Source-Code)
+* [GPX Pathing Setup](https://github.com/DNA64/NecroBotWiki/wiki/GPX-Pathing-Setup)
+* [Using your own DeviceInfo](https://github.com/DNA64/NecroBotWiki/wiki/Device-Setup)
+  * [Chat & Rules](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules)
 * [Chatting using Discord]
 * [Rules]
 * [Some more info]
-  *  [Sniping Setup](https://github.com/DNA64/NecroBotWiki/blob/master/Sniping-Setup.md)
+  *  [Sniping Setup](https://github.com/DNA64/NecroBotWiki/wiki/Sniping-Setup)
 * [Manual Locations]
 * [Automatic Locations]
-  *  [Config](https://github.com/DNA64/NecroBotWiki/blob/master/Config.md)
-  *  [Telegram](https://github.com/DNA64/NecroBotWiki/blob/master/Telegram.md)
-  *  [Resources](https://github.com/DNA64/NecroBotWiki/blob/master/Resources.md)
-  *  [Todo](https://github.com/DNA64/NecroBotWiki/blob/master/Todo.md)
+  *  [Config](https://github.com/DNA64/NecroBotWiki/wiki/Config)
+  *  [Telegram](https://github.com/DNA64/NecroBotWiki/wiki/Telegram)
+  *  [Resources](https://github.com/DNA64/NecroBotWiki/wiki/Resources)
+  *  [Todo](https://github.com/DNA64/NecroBotWiki/wiki/Todo)
 
-https://github.com/DNA64/NecroBotWiki
+  _https://github.com/DNA64/NecroBotWiki/wiki_
+
