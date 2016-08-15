@@ -1,4 +1,4 @@
-# GPX Pathing Setup
+## GPX Pathing Setup
 
 1.  Go to https://www.plotaroute.com/routeplanner
 2.  Create your path (Tutorial to follow), Use as many points as you'd like! It is recommended to have the path end near the beginning of the path so it can loop.
