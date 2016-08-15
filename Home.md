@@ -21,7 +21,7 @@ This wiki was rebuilt using Google cached pages in a effort to preserve the info
 * [Some more info]
   *  [Sniping Setup](https://github.com/DNA64/NecroBotWiki/wiki/Sniping-Setup)
 * [Manual Locations]
-* [Automatic Locations]
+* [Automatic Locations](https://github.com/DNA64/NecroBotWiki/wiki/Automatic-Locations-Sniping-Guide)
   *  [Config](https://github.com/DNA64/NecroBotWiki/wiki/Config)
   *  [Telegram](https://github.com/DNA64/NecroBotWiki/wiki/Telegram)
   *  [Resources](https://github.com/DNA64/NecroBotWiki/wiki/Resources)
