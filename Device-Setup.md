@@ -11,6 +11,7 @@ If you still prefer to use your own device, you can do that as well! If you do y
 ## Use your own device info
 
 To change the device information in /Config/auth.json to YOUR personal device, you will need android-sdk with adb (and drivers for your phone). Here are the correlating values with the command to run to grab the value off your phone:
+
 `"DeviceId": "", // adb.exe shell settings get secure android_id`   
 `"AndroidBoardName": "", // adb.exe shell getprop ro.product.board`   
 `"AndroidBootloader": "", // adb.exe shell getprop ro.boot.bootloader`   
