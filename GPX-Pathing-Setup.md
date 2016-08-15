@@ -7,13 +7,13 @@
 5.  Ensure that (default) GPS, GPX, and TRACK are all checked.
 6.  Click the Download Button.
 7.  Open the file in Notepad++
-8.  Remove the highlighted block of data from the .gpx file using NotePad++ or NotePad.
-9.  Your .gpx file whould look something like this(Coming Soon!)
+8.  Remove the [highlighted block of data](http://i.imgur.com/Px6Ba22.png) from the .gpx file using NotePad++ or NotePad.
+9.  Your .gpx file whould look something like this(http://file)
 10. Save/Move the .gpx wherever your NecroBot.exe is.
 11. In the config set `UseGPXPathing` to `true` and `GPXFile` to `X.gpx` where `X` is your filename.
 12. Set your default coordinates near the start of your path to begin pathing.
 13. Launch the program!
 
-Submitted GPX paths can be found here(Coming Soon!).
+Submitted GPX paths can be found here(http://link).
 
 _https://github.com/DNA64/NecroBotWiki/wiki_
