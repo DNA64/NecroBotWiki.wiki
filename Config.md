@@ -1,5 +1,3 @@
-# Config
-
 Each of the following files are populated at different stages of the bots runtime.
 
 # Table of Contents
