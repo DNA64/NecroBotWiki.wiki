@@ -2,6 +2,8 @@
 
 Note: You will need some basic Computer Experience. Need help? Join the [Chat!](#) The Issue Tracker is not for help!
 
+***
+
 ## Installation & Configuration
 
 ### Compiled release steps are recommended for any end-user who has no intention of modifying the source code.
