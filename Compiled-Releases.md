@@ -1,9 +1,7 @@
 # Getting Started - Compiled Release Setup
 
-Note: You will need some basic Computer Experience. Need help? Join the [Chat!](#) The Issue Tracker is not for help!
-
+Note: You will need some basic Computer Experience. Need help? Join the [Chat!](https://github.com/DNA64/NecroBotWiki/blob/master/Chat-%26-Rules.md#chatting-using-discord) The Issue Tracker is not for help!
 ***
-
 ## Installation & Configuration
 
 ### Compiled release steps are recommended for any end-user who has no intention of modifying the source code.
@@ -17,7 +15,7 @@ Note: You will need some basic Computer Experience. Need help? Join the [Chat!](
 5.  Change AuthType to `google` or `ptc` based on your login type of choice.
 6.  Enter your username and password with quotes around them. You can find an example below.
   * For Google logins, use `GoogleUsername` and `GooglePassword`.
-If the Google login uses 2-factor authentication, you will be prompted when Necrobot attempts to login.
+     * If the Google login uses 2-factor authentication, you will be prompted when Necrobot attempts to login.
   * For PTC logins, use `PTCUsername` and `PTCPassword`. Make sure to keep the quotations " " in front and at the end.
 
 ```  
