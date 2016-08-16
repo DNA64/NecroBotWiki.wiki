@@ -417,4 +417,5 @@ Pokemon Trainer Club username used when `AuthType` is set to `ptc`
 
 Pokemon Trainer Club username used when `AuthType` is set to `ptc`
 
-https://github.com/DNA64/NecroBotWiki
+
+  _https://github.com/DNA64/NecroBotWiki/wiki_
