@@ -2,7 +2,7 @@
   * [Home](https://github.com/DNA64/NecroBotWiki/wiki/Home)
   * [About Necrobot]
   * [FAQ](https://github.com/DNA64/NecroBotWiki/wiki/FAQ)
-  * [Getting Started]
+  * [Getting Started](https://github.com/DNA64/NecroBotWiki/wiki/Getting-Started)
 * [Compiled Release Setup](https://github.com/DNA64/NecroBotWiki/wiki/Compiled-Releases)
 * [Source Code Setup [DEV]](https://github.com/DNA64/NecroBotWiki/wiki/Source-Code)
 * [GPX Pathing Setup](https://github.com/DNA64/NecroBotWiki/wiki/GPX-Pathing-Setup)
