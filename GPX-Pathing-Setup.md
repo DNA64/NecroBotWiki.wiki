@@ -14,6 +14,6 @@
 12. Set your default coordinates near the start of your path to begin pathing.
 13. Launch the program!
 
-Submitted GPX paths can be found here(Coming Soon!).
+Submitted GPX paths can be found [here](https://github.com/DNA64/NecroBotWiki/wiki/Locations-&-GPX-Route-Files).
 
 _https://github.com/DNA64/NecroBotWiki/wiki_
