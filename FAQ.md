@@ -39,7 +39,7 @@ Please refer to Necro's response below. Other bots who share the same API have c
 
 Your account has been softbanned because your account has travelled too far to too short of a time window. The length of the soft ban depends on the distance that you traveled which can be anywhere from 5 mins to 3 hours. Check your new location every 30 minutes until you can successfully catch Pokemon again.
 
-How do I run NecroBot without any prompts?
+## How do I run NecroBot without any prompts?
 
 Set StartupWelcomeDelay to false. This setting is default to true to prevent people from locating to the wrong locations by mistake.
 
