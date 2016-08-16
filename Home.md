@@ -30,7 +30,7 @@ This wiki was rebuilt using Google cached pages in a effort to preserve the info
 ```
 This project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3)
 ```
-You can find all necessary information [here]().
+You can find all necessary information [here](https://github.com/DNA64/NecroBotWiki/wiki/Resources).
 
 # Credits
 Thanks to Feroxs' hard work on the API & Console, Without him, NecroBot would not have been possible. ![](https://camo.githubusercontent.com/0a488602d9c381cb16803ddc9efd06912a4105b4/687474703a2f2f692e696d6775722e636f6d2f4a4a6b7a4530702e706e67) 
