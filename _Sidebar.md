@@ -1,5 +1,5 @@
 
-  * Home
+  * [Home](https://github.com/DNA64/NecroBotWiki/wiki/Home)
   * [About Necrobot]
   * [FAQ](https://github.com/DNA64/NecroBotWiki/wiki/FAQ)
   * [Getting Started]
