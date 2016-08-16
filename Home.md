@@ -1,9 +1,8 @@
-# NecroBotWiki
+# Welcome to the Unofficial NecroBot wiki!
 Reference document for the original NecroBot intended for Educational use only.
 
-Welcome to the Unofficial NecroBot wiki!
 
-This wiki was rebuilt using Google cached pages in a effort to preserve the information for educational purposes. Some contents may be missing or removed as they are no longer relevant or available.
+This wiki was rebuilt using Google cached pages in a effort to preserve the information for educational purposes. Some contents may be no longer be relevant or available.
 
 ##Sitemap
 
@@ -26,6 +25,18 @@ This wiki was rebuilt using Google cached pages in a effort to preserve the info
   *  [Telegram](https://github.com/DNA64/NecroBotWiki/wiki/Telegram)
   *  [Resources](https://github.com/DNA64/NecroBotWiki/wiki/Resources)
   *  [Todo](https://github.com/DNA64/NecroBotWiki/wiki/Todo)
+
+# License
+```
+This project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3)
+```
+You can find all necessary information [here]().
+
+# Credits
+Thanks to Feroxs' hard work on the API & Console, Without him, NecroBot would not have been possible. ![](https://camo.githubusercontent.com/0a488602d9c381cb16803ddc9efd06912a4105b4/687474703a2f2f692e696d6775722e636f6d2f4a4a6b7a4530702e706e67) 
+
+Also, thanks to everyone who volunteered by contributing to the Pull Requests!
+And lastly thanks to all those that donated!
 
   _https://github.com/DNA64/NecroBotWiki/wiki_
 
