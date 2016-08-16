@@ -35,4 +35,4 @@ With this setup, Necrobot will rely on a separate location feeder service instea
 4.  Pogofeeder should give you a new notification about a connection.
 5.  If you start getting notifications about Pokemon in PogoFeeder, you set it up correctly. You should see Necrobot attempt to catch some of the Pokemon, but it will not catch them all depending on how quick Pogofeeder finds the coordinates.
 
-
+  _https://github.com/DNA64/NecroBotWiki/wiki_
