@@ -1,5 +1,5 @@
 # Welcome to the Unofficial NecroBot wiki!
-Reference document for the original NecroBot intended for Educational use only.
+Reference documents for the original NecroBot intended for Educational use only.
 
 
 This wiki was rebuilt using Google cached pages in a effort to preserve the information for educational purposes. Some contents may be no longer be relevant or available.
@@ -9,16 +9,16 @@ This wiki was rebuilt using Google cached pages in a effort to preserve the info
   * Home
   * [About Necrobot]
   * [FAQ](https://github.com/DNA64/NecroBotWiki/wiki/FAQ)
-  * [Getting Started]
+  * [Getting Started](https://github.com/DNA64/NecroBotWiki/wiki/Getting-Started)
 * [Compiled Release Setup](https://github.com/DNA64/NecroBotWiki/wiki/Compiled-Releases)
 * [Source Code Setup [DEV]](https://github.com/DNA64/NecroBotWiki/wiki/Source-Code)
 * [GPX Pathing Setup](https://github.com/DNA64/NecroBotWiki/wiki/GPX-Pathing-Setup)
 * [Locations & GPX Route Files](https://github.com/DNA64/NecroBotWiki/wiki/Locations-&-GPX-Route-Files)
 * [Using your own DeviceInfo](https://github.com/DNA64/NecroBotWiki/wiki/Device-Setup)
   * [Chat & Rules](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules)
-* [Chatting using Discord]
-* [Rules]
-* [Some more info]
+* [Chatting using Discord](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules#chatting-using-discord)
+* [Rules](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules#rules)
+* [Some more info](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules#some-more-info)
   *  [Sniping Setup](https://github.com/DNA64/NecroBotWiki/wiki/Sniping-Setup)
 * [Manual Locations](https://github.com/DNA64/NecroBotWiki/wiki/Manual-Locations-Sniping-Guide)
 * [Automatic Locations](https://github.com/DNA64/NecroBotWiki/wiki/Automatic-Locations-Sniping-Guide)
