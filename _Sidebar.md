@@ -1,6 +1,6 @@
 
   * [Home](https://github.com/DNA64/NecroBotWiki/wiki/Home)
-  * [About Necrobot]
+  * [About Necrobot](https://github.com/DNA64/NecroBotWiki/wiki/About-Necrobot)
   * [FAQ](https://github.com/DNA64/NecroBotWiki/wiki/FAQ)
   * [Getting Started](https://github.com/DNA64/NecroBotWiki/wiki/Getting-Started)
 * [Compiled Release Setup](https://github.com/DNA64/NecroBotWiki/wiki/Compiled-Releases)
