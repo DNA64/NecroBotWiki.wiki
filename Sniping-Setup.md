@@ -24,4 +24,5 @@ Defined by the scheduled interval above, NecroBot will utilize ~~PokeVision~~ to
 
 With this setup, Necrobot will rely on a separate location feeder service instead of the config. This service will run on the same machine as Necrobot to supply dynamic Pokemon locations from the Discord server channels for sniping.
 
-_https://github.com/DNA64/NecroBotWiki_
+
+  _https://github.com/DNA64/NecroBotWiki/wiki_
