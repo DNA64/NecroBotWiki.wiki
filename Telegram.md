@@ -32,4 +32,4 @@ v0.7.7 updated v0.8.2
 
 _via @MineMalox_
 
-_https://github.com/DNA64/NecroBotWiki_
+  _https://github.com/DNA64/NecroBotWiki/wiki_
