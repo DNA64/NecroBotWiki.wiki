@@ -59,3 +59,6 @@ A) Typing Mr. Mime or Mr Mime where the correct syntax would be MrMime.
 B) Typing a name incorrectly, Pikochu as opposed to the correct Pikachu.
 
 Both of these will force NecroBot to crash.
+
+
+  _https://github.com/DNA64/NecroBotWiki/wiki_
