@@ -11,7 +11,7 @@
   * [Chat & Rules](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules)
 * [Chatting using Discord](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules#chatting-using-discord)
 * [Rules](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules#rules)
-* [Some more info](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules#see-more-info)
+* [Some more info](https://github.com/DNA64/NecroBotWiki/wiki/Chat-&-Rules#some-more-info)
   *  [Sniping Setup](https://github.com/DNA64/NecroBotWiki/wiki/Sniping-Setup)
 * [Manual Locations](https://github.com/DNA64/NecroBotWiki/wiki/Manual-Locations-Sniping-Guide)
 * [Automatic Locations](https://github.com/DNA64/NecroBotWiki/wiki/Automatic-Locations-Sniping-Guide)
